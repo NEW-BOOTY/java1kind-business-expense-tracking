@@ -1,0 +1,17 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Dashboard <a href="{{ url_for('export_expenses') }}" class="btn btn-sm" style="margin-left:1rem">Export CSV</a></h1>
+<div class="stat-grid">
+  <div class="stat"><div class="num">{{ stats.total }}</div><div class="label">Expenses</div></div>
+  <div class="stat"><div class="num">${{ stats.total_amt }}</div><div class="label">Total Spent</div></div>
+  <div class="stat"><div class="num">${{ stats.this_month }}</div><div class="label">This Month</div></div>
+  <div class="stat"><div class="num">{{ stats.categories }}</div><div class="label">Categories</div></div>
+  <div class="stat"><div class="num">{{ stats.projects }}</div><div class="label">Projects</div></div>
+</div>
+<div class="card"><h2 style="font-size:1rem;margin-bottom:.75rem;">Recent Expenses</h2>
+<table><tr><th>Description</th><th>Amount</th><th>Date</th></tr>
+{% for e in recent %}<tr><td>{{ e.description }}</td><td>${{ e.amount }}</td><td>{{ e.expense_date }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

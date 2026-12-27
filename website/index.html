@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Expense Tracking Platform — JAVA1KIND™</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0a0a;background-image:radial-gradient(circle at 50% -10%,#2a2110,transparent 55%);color:#d7d7d7;font-family:"Courier New",Courier,monospace;line-height:1.65;padding:2.5rem 1rem 4rem}
+.tape{max-width:640px;margin:0 auto;background:#141414;border-left:2px dashed #c9a227;border-right:2px dashed #c9a227;padding:2.2rem 2.4rem;box-shadow:0 30px 80px rgba(0,0,0,.8)}
+.eyebrow{text-align:center;letter-spacing:.25em;font-size:.72rem;color:#a8a8a8;text-transform:uppercase}
+h1{text-align:center;font-size:2rem;line-height:1.2;color:#e3c565;margin:.6rem 0;text-transform:uppercase}
+.sub{text-align:center;color:#d7d7d7}
+img.hero{width:100%;display:block;margin:1.4rem 0;border:1px solid #c9a227}
+.cut{border:none;border-top:2px dashed #555;margin:1.8rem 0}
+h2{font-size:1rem;letter-spacing:.2em;text-transform:uppercase;color:#c9a227;text-align:center}
+.line{display:flex;align-items:baseline;gap:.5rem;margin:.55rem 0}
+.line .dots{flex:1;border-bottom:2px dotted #555}
+.line .amt{color:#e3c565;font-weight:bold;white-space:nowrap}
+.red{color:#e05252}
+.note{border:1px solid #b91c1c;padding:.9rem 1.1rem;background:rgba(185,28,28,.08)}
+pre{background:#000;border:1px solid #333;padding:1rem;overflow-x:auto;color:#d7d7d7}
+.btn{display:block;text-align:center;background:#c9a227;color:#0a0a0a;font-weight:bold;text-decoration:none;padding:.85rem;margin:1.2rem 0;letter-spacing:.08em;text-transform:uppercase}
+.btn:hover{background:#e3c565}
+a{color:#e3c565}
+.barcode{height:52px;margin:1.6rem auto .4rem;max-width:320px;background:repeating-linear-gradient(90deg,#d7d7d7 0 3px,transparent 3px 7px,#d7d7d7 7px 8px,transparent 8px 14px,#c9a227 14px 17px,transparent 17px 21px)}
+footer{text-align:center;color:#a8a8a8;font-size:.85rem;margin-top:1rem}
+.center{text-align:center}
+</style></head><body><main class="tape">
+<p class="eyebrow">JAVA1KIND™ White-Label Micro-SaaS · J1K-MS-BET-009 · v1.0.0</p>
+<h1>Business Expense Tracking Platform</h1>
+<p class="sub">*** Every expense, on the record ***<br>A local-first ledger for what the business actually spends — logged by you, stored on your machine, exported when you need it.</p>
+<img class="hero" src="assets/hero.webp" alt="Black ledger book with gold receipt slips and a silver calculator">
+<a class="btn" href="mailto:Java1kind@programmer.net?subject=Business%20Expense%20Tracking%20Platform">Contact to license</a>
+<hr class="cut"><h2>Itemized features</h2>
+<div class="line"><span>Log expenses — description, amount, date</span><span class="dots"></span><span class="amt">INCLUDED</span></div>
+<div class="line"><span>Decimal-exact amounts (no float drift)</span><span class="dots"></span><span class="amt">INCLUDED</span></div>
+<div class="line"><span>Categories &amp; projects on every expense</span><span class="dots"></span><span class="amt">INCLUDED</span></div>
+<div class="line"><span>Receipt note attached to each entry</span><span class="dots"></span><span class="amt">INCLUDED</span></div>
+<div class="line"><span>Dashboard — total spent, this month, recent</span><span class="dots"></span><span class="amt">INCLUDED</span></div>
+<div class="line"><span>CSV export of your expenses</span><span class="dots"></span><span class="amt">INCLUDED</span></div>
+<div class="line"><span>Per-user expense records, admin first-run setup</span><span class="dots"></span><span class="amt">INCLUDED</span></div>
+<div class="line"><span>White-label branding via BRAND_NAME</span><span class="dots"></span><span class="amt">INCLUDED</span></div>
+<hr class="cut"><h2>Honest limitations</h2>
+<p class="note">Receipts are <span class="red">text notes only</span> — no receipt photo upload or OCR. No approval workflow, reimbursement payouts, bank/card feeds, multi-currency, or email reminders. One local SQLite database; no SSO or MFA. It records what you enter; it does not fetch transactions for you.</p>
+<hr class="cut"><h2>How it runs</h2>
+<p>Self-hosted Flask + SQLite. <strong>No Docker required</strong> — plain Python is the first-class path:</p>
+<pre>./install.sh   # venv + requirements
+./start.sh     # http://127.0.0.1:5109</pre>
+<p>Binds 127.0.0.1 by default; PORT, DATA_DIR, and BRAND_NAME are environment overrides. CSRF-protected forms.</p>
+<hr class="cut"><h2 id="pricing">Pricing — collection receipt</h2>
+<p class="center">Included in the <strong>White-Label Micro-SaaS Collection</strong>:</p>
+<div class="line"><span>Intro</span><span class="dots"></span><span class="amt">$32</span></div>
+<div class="line"><span>Pro</span><span class="dots"></span><span class="amt">$64</span></div>
+<div class="line"><span>Commercial</span><span class="dots"></span><span class="amt">$129</span></div>
+<p class="center">Standalone white-label licensing: <a href="mailto:Java1kind@programmer.net">Java1kind@programmer.net</a></p>
+<div class="barcode"></div>
+<p class="center">*** THANK YOU ***</p>
+<footer>Copyright © 2026 Devin B. Royal. All Rights Reserved.<br><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:Java1kind@programmer.net">Contact</a></footer>
+</main></body></html>

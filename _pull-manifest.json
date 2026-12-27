@@ -1,0 +1,141 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/CHANGELOG.md",
+      "listed_size": 301,
+      "written_size": 301
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/INSTALL.md",
+      "listed_size": 345,
+      "written_size": 345
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/LICENSE.md",
+      "listed_size": 302,
+      "written_size": 302
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/PRODUCT-ID",
+      "listed_size": 15,
+      "written_size": 15
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/QUICKSTART.md",
+      "listed_size": 239,
+      "written_size": 239
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/README.md",
+      "listed_size": 261,
+      "written_size": 261
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/SECURITY.md",
+      "listed_size": 293,
+      "written_size": 293
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/START-HERE.md",
+      "listed_size": 336,
+      "written_size": 336
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/SUPPORT.md",
+      "listed_size": 264,
+      "written_size": 264
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/install.sh",
+      "listed_size": 685,
+      "written_size": 685
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/migrations/001_initial.sql",
+      "listed_size": 1164,
+      "written_size": 1164
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/requirements.txt",
+      "listed_size": 231,
+      "written_size": 231
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/src/app.py",
+      "listed_size": 8937,
+      "written_size": 8937
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/src/templates/base.html",
+      "listed_size": 3695,
+      "written_size": 3695
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/src/templates/categories.html",
+      "listed_size": 574,
+      "written_size": 574
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/src/templates/dashboard.html",
+      "listed_size": 1148,
+      "written_size": 1148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/src/templates/expenses.html",
+      "listed_size": 1272,
+      "written_size": 1272
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/src/templates/login.html",
+      "listed_size": 630,
+      "written_size": 630
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/src/templates/projects.html",
+      "listed_size": 679,
+      "written_size": 679
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/src/templates/setup.html",
+      "listed_size": 860,
+      "written_size": 860
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/start.sh",
+      "listed_size": 657,
+      "written_size": 657
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/status.sh",
+      "listed_size": 493,
+      "written_size": 493
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/stop.sh",
+      "listed_size": 474,
+      "written_size": 474
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/tests/conftest.py",
+      "listed_size": 589,
+      "written_size": 589
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/tests/test_ms09_app.py",
+      "listed_size": 4398,
+      "written_size": 4398
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS09-BUSINESS-EXPENSE-TRACKING/uninstall.sh",
+      "listed_size": 376,
+      "written_size": 376
+    }
+  ],
+  "skipped": []
+}

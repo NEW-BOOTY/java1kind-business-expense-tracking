@@ -1,0 +1,8 @@
+-- Copyright © Devin B. Royal. All Rights Reserved.
+-- Business Expense Tracking Platform Initial Migration
+CREATE TABLE IF NOT EXISTS users (id INTEGER PRIMARY KEY AUTOINCREMENT, username TEXT NOT NULL UNIQUE, email TEXT NOT NULL UNIQUE, password_hash TEXT NOT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS categories (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL UNIQUE);
+CREATE TABLE IF NOT EXISTS projects (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL, code TEXT UNIQUE, is_active BOOLEAN DEFAULT 1);
+CREATE TABLE IF NOT EXISTS expenses (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER REFERENCES users(id), amount NUMERIC(12,2) NOT NULL, description TEXT NOT NULL, category_id INTEGER REFERENCES categories(id), project_id INTEGER REFERENCES projects(id), expense_date DATE, receipt_note TEXT, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS receipts (id INTEGER PRIMARY KEY AUTOINCREMENT, expense_id INTEGER REFERENCES expenses(id), filename TEXT, notes TEXT, uploaded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+-- Copyright © Devin B. Royal. All Rights Reserved.
